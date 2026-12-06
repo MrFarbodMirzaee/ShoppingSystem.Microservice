@@ -381,6 +381,13 @@ ShoppingSystem is continuously evolving. The following features and improvements
 
 | Category | Planned Improvement |
 |---|---|
+# Future To Do List
+[⬆ Back to Top](#top)
+
+ShoppingSystem is continuously evolving. The following features and improvements are planned for future development, focusing on scalability, cloud infrastructure, security, performance, maintainability, and intelligent automation.
+
+| Category | Planned Improvement |
+|---|---|
 | Infrastructure | Fully containerize the complete application using Docker |
 | Infrastructure | Containerize all microservices |
 | Infrastructure | Containerize infrastructure dependencies |
@@ -442,6 +449,21 @@ ShoppingSystem is continuously evolving. The following features and improvements
 | CI/CD | Integrate GitHub Actions with AWS deployment workflows |
 | CI/CD | Automate Docker image publishing to Amazon ECR |
 | CI/CD | Automate deployments to Amazon ECS or EKS |
+| AI & Agentic Integration | Integrate AI capabilities into the application architecture |
+| AI & Agentic Integration | Connect the application with external AI agents |
+| AI & Agentic Integration | Explore Model Context Protocol (MCP) for connecting AI agents with application services |
+| AI & Agentic Integration | Implement AI-powered agents for automating business workflows |
+| AI & Agentic Integration | Enable AI agents to interact with application APIs and microservices |
+| AI & Agentic Integration | Explore Microsoft Semantic Kernel for AI orchestration |
+| AI & Agentic Integration | Integrate Large Language Models (LLMs) through external AI providers |
+| AI & Agentic Integration | Implement Retrieval-Augmented Generation (RAG) for context-aware AI interactions |
+| AI & Agentic Integration | Introduce AI-powered product search and recommendations |
+| AI & Agentic Integration | Implement intelligent customer support capabilities |
+| AI & Agentic Integration | Explore multi-agent systems for collaborative task execution |
+| AI & Agentic Integration | Implement secure authentication and authorization for AI agent interactions |
+| AI & Agentic Integration | Introduce human-in-the-loop approval for sensitive agent operations |
 | Documentation | Expand API documentation and developer guides |
 | Documentation | Improve architecture and deployment documentation |
 | Documentation | Document AWS infrastructure and cloud deployment architecture |
+| Documentation | Document AI integration architecture and agent communication workflows |
+| Documentation | Document MCP server configuration and available tools |
