@@ -374,10 +374,12 @@ The test projects cover different layers of the system, including:
 ## Running All Tests
 
 ---
-| Category | Planned Improvement |
-|---|---|
 # Future To Do List
 [⬆ Back to Top](#top)
+
+ShoppingSystem is continuously evolving. The following features and improvements are planned for future development, focusing on scalability, cloud infrastructure, security, performance, maintainability, and intelligent automation.
+
+| Category | Planned Improvement |
 |---|---|
 | Infrastructure | Fully containerize the complete application using Docker |
 | Infrastructure | Containerize all microservices |
